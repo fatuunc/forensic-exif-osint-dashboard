@@ -1,0 +1,26 @@
+# API Key - ASLA GitHub'a yükleme!
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Yedek dosyalar
+*_BACKUP_*.py
+
+# Çıktı ve rapor dosyaları (büyük boyutlu)
+cikti/
+*.html
+*.kml
+*.pdf
+*.pptx
+
+# Log
+log.txt
+
+# Windows
+Thumbs.db
+desktop.ini

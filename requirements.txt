@@ -1,0 +1,7 @@
+streamlit
+requests
+exifread
+Pillow
+pandas
+folium
+deep-translator
